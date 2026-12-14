@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>PAH-BOL · Variantes del gen PAH y fenilcetonuria</title>
+<meta name="claude:search" content="Prototipo académico y documental en español que organiza estudios sobre variantes del gen PAH y la fenilcetonuria en Argentina, Brasil, México y Ecuador. Incluye catálogo de variantes con buscador, efecto enzimático, relación genotipo-fenotipo y un mapa esquemático de Latinoamérica con los vacíos de información, entre ellos Bolivia.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f4f8fc;--card:#fff;--ink:#10243e;--mut:#4d6481;--navy:#0b2545;--mid:#1d4e89;--lt:#dbe9f7;--line:#c5d6ea;--warn:#fff6e0;--warnb:#c99a2e;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1626;--card:#10233b;--ink:#e6eef8;--mut:#9fb4cf;--navy:#06101f;--mid:#7fb0ea;--lt:#17304f;--line:#264566;--warn:#2d2610;--warnb:#c99a2e}}
+:root[data-theme="dark"]{--bg:#0a1626;--card:#10233b;--ink:#e6eef8;--mut:#9fb4cf;--navy:#06101f;--mid:#7fb0ea;--lt:#17304f;--line:#264566;--warn:#2d2610;--warnb:#c99a2e}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.25;margin:0 0 .5rem}
+header{background:#0b2545;color:#fff;padding:1.4rem 1rem 0}
+header .in,main,footer{max-width:1040px;margin:0 auto}
+header h1{font-size:clamp(1.6rem,4vw,2.3rem);color:#fff}
+header p{margin:.2rem 0 1rem;color:#c9dcf2;max-width:70ch}
+nav{display:flex;gap:.25rem;overflow-x:auto;position:sticky;top:0;background:#0b2545;padding:0 1rem;z-index:5}
+nav .in{display:flex;gap:.25rem;max-width:1040px;margin:0 auto;width:100%}
+nav button{background:none;border:0;border-bottom:3px solid transparent;color:#c9dcf2;padding:.7rem .9rem;font:inherit;font-size:.95rem;cursor:pointer;white-space:nowrap}
+nav button[aria-selected=true]{color:#fff;border-color:#8fc1f5;font-weight:600}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #8fc1f5;outline-offset:2px}
+main{padding:1.2rem 1rem 2rem}
+.warn{background:var(--warn);border:1px solid var(--warnb);border-radius:6px;padding:.7rem .9rem;font-size:.92rem;margin-bottom:1.2rem}
+section[hidden]{display:none}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:1rem 1.1rem;margin:0 0 1rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.note{color:var(--mut);font-size:.9rem}
+.na{color:var(--mut);font-style:italic}
+.msg{border-left:4px solid var(--mid);background:var(--lt);padding:.7rem 1rem;margin:1rem 0;font-family:Georgia,serif;font-size:1.05rem}
+.tabs{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1rem}
+.tabs button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:.35rem .9rem;font:inherit;font-size:.92rem;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--mid);color:#fff;border-color:var(--mid)}
+:root[data-theme="dark"] .tabs button[aria-pressed=true]{color:#06101f}
+.tw{overflow-x:auto;margin:.5rem 0 1rem}
+table{border-collapse:collapse;width:100%;font-size:.92rem;background:var(--card)}
+th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:var(--lt)}
+.ctl{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:.6rem}
+input,select{font:inherit;padding:.45rem .6rem;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+input{flex:1;min-width:200px}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:.25rem .9rem;margin:.5rem 0}
+dt{font-weight:600}dd{margin:0}
+@media(max-width:520px){dl{grid-template-columns:1fr}dd{margin-bottom:.4rem}}
+.bar{height:10px;background:var(--mid);border-radius:3px}
+.map{display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(9,minmax(44px,auto));gap:5px;max-width:520px;margin:.5rem auto 1rem}
+.map button{border:2px solid var(--line);border-radius:6px;font:inherit;font-size:.78rem;padding:2px;cursor:pointer;background:var(--lt);color:var(--ink);line-height:1.15}
+.map button.s{background:#1d4e89;border-color:#1d4e89;color:#fff;font-weight:600}
+.map button.b{background:repeating-linear-gradient(45deg,var(--card),var(--card) 6px,var(--lt) 6px,var(--lt) 12px);border:2px dashed var(--mid);font-weight:700}
+.map button[aria-pressed=true]{outline:3px solid #f0b429}
+.lg{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;font-size:.88rem;justify-content:center}
+.lg i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:.35rem}
+ol li{margin-bottom:.6rem}
+footer{padding:1rem;font-size:.85rem;color:var(--mut)}
+</style>
+</head>
+<body>
+<header><div class="in">
+<h1>PAH-BOL</h1>
+<p>Organización y visualización de información genética de la fenilcetonuria: variantes del gen PAH en Latinoamérica.</p>
+</div></header>
+<nav aria-label="Módulos"><div class="in" role="tablist" id="nav"></div></nav>
+<main>
+<div class="warn"><b>Prototipo académico y documental.</b> No es una herramienta de diagnóstico, no almacena datos de pacientes y no ofrece recomendaciones médicas. Los datos provienen solo de las referencias listadas; lo que no aparece en ellas se muestra como «No disponible en las fuentes consultadas».</div>
+
+<section id="m1">
+<h2>Módulo 1 · Catálogo de variantes por país</h2>
+<p class="note">Cada estudio es independiente. Las frecuencias no son comparables directamente: cambian la población, el método y el denominador.</p>
+<div class="tabs" id="t1" role="group" aria-label="País"></div>
+<div id="fich"></div>
+<h3>Buscar y filtrar variantes</h3>
+<div class="ctl">
+<input id="q" type="search" placeholder="Nombre o nomenclatura (p. ej. Arg261Gln, c.1066-11G&gt;A)" aria-label="Buscar variante">
+<select id="fc" aria-label="País"><option value="">Todos los países</option></select>
+<select id="ft" aria-label="Tipo general"><option value="">Todos los tipos</option><option>Missense</option><option>Intrónica</option><option>nd">Tipo no disponible</option></select>
+</div>
+<div class="tw"><table><thead><tr><th>Variante</th><th>Equivalencia</th><th>País</th><th>Tipo general</th><th>Frecuencia reportada</th><th>Ref.</th></tr></thead><tbody id="vb"></tbody></table></div>
+<p class="note" id="vn"></p>
+<h3>Genotipos de Ecuador</h3>
+<p class="note">Aquí la frecuencia es de <b>genotipos</b> (combinación de dos copias), no de alelos. Fuente: [4].</p>
+<div class="tw"><table><thead><tr><th>Genotipo reportado</th><th>Frecuencia</th></tr></thead><tbody>
+<tr><td>c.[754C&gt;T];[754C&gt;T] (p.Arg252Trp en ambas copias)</td><td>23,68 %</td></tr>
+<tr><td>c.[1045T&gt;C];[1045T&gt;C] (p.Ser349Pro en ambas copias)</td><td>15,79 %</td></tr>
+<tr><td>c.[441+5G&gt;T];[754C&gt;T]</td><td>13,16 %</td></tr></tbody></table></div>
+</section>
+
+<section id="m2" hidden>
+<h2>Módulo 2 · Efecto enzimático</h2>
+<div class="card"><h3>Función normal <span class="note">(explicación general de biología molecular [6][7])</span></h3>
+<p>El gen PAH contiene las instrucciones para producir la fenilalanina hidroxilasa, una enzima que actúa sobre todo en el hígado. Convierte fenilalanina (Phe) en tirosina usando oxígeno molecular (O₂) y el cofactor tetrahidrobiopterina (BH4).</p>
+<p><b>Fenilalanina + O₂ + BH4 → Tirosina + productos derivados del metabolismo del BH4</b></p>
+<p>Cuando la actividad de la enzima es insuficiente, la fenilalanina puede acumularse en la sangre.</p></div>
+<div class="card"><h3>Cómo pueden afectar las variantes a la enzima</h3>
+<p class="note">Son mecanismos generales posibles. Aplicarlos a una variante concreta requiere un estudio funcional de esa variante.</p>
+<ul><li><b>Estructura:</b> una sustitución de aminoácido puede cambiar la forma tridimensional de la proteína.</li>
+<li><b>Estabilidad:</b> la proteína puede ser menos estable o degradarse antes.</li>
+<li><b>Actividad catalítica:</b> la variante puede afectar regiones clave para la reacción.</li>
+<li><b>Procesamiento del ARN:</b> las variantes en regiones de splicing pueden alterar el ARN mensajero y la producción de proteína.</li></ul></div>
+<div class="card"><h3>Regiones funcionales</h3>
+<ul><li><b>Dominio regulador ACT:</b> participa en la regulación de la actividad.</li><li><b>Dominio catalítico:</b> participa directamente en la reacción.</li><li><b>Región de oligomerización:</b> organiza las subunidades de la proteína.</li></ul>
+<p class="note">Ubicar una variante en un dominio describe dónde está, pero no demuestra su efecto funcional.</p>
+<p><b>Dato de los estudios (no es evidencia funcional):</b> proporción de variantes que afectó el dominio catalítico: Argentina 77 % [1]; México 56,6 % [3]; Ecuador 53,3 % [4]. Brasil: <span class="na">No disponible en las fuentes consultadas</span>.</p></div>
+<h3>Variantes y efecto funcional</h3>
+<div class="tw"><table><thead><tr><th>Variante</th><th>País en los estudios</th><th>Tipo general</th><th>Efecto funcional específico</th></tr></thead><tbody id="eb"></tbody></table></div>
+<div class="warn">La tabla indica clasificación general y países donde aparece cada variante en los estudios seleccionados. No es una demostración experimental de su efecto. Las fuentes consultadas no aportan porcentajes de actividad residual ni efectos estructurales específicos.</div>
+<div class="card"><h3>Consecuencia metabólica general <span class="note">(explicación general)</span></h3>
+<ol><li>Menor conversión de fenilalanina en tirosina.</li><li>Aumento de fenilalanina en sangre.</li><li>Alteraciones en el metabolismo de la fenilalanina.</li><li>Posibles efectos sobre el sistema nervioso si la elevación no se controla adecuadamente.</li></ol><p class="note">La magnitud varía entre personas.</p></div>
+</section>
+
+<section id="m3" hidden>
+<h2>Módulo 3 · Relación genotipo-fenotipo</h2>
+<div class="grid">
+<div class="card"><h3>Genotipo</h3><p>Combinación de variantes en las dos copias del gen PAH: <b>homocigoto</b> (misma variante en ambas) o <b>heterocigoto compuesto</b> (variantes distintas).</p></div>
+<div class="card"><h3>Fenotipo</h3><p>Características bioquímicas y clínicas observables. Los estudios usan categorías como hiperfenilalaninemia, PKU leve, moderada y clásica. Varían entre estudios y no deben combinarse automáticamente.</p></div></div>
+<div class="msg">«El genotipo proporciona información importante sobre la enfermedad, pero no determina por sí solo todas las características del fenotipo.»</div>
+<h3>Información publicada por país</h3>
+<div id="gp"></div>
+<h3>Comparación de los estudios</h3>
+<div class="tw"><table><thead><tr><th>País</th><th>Pacientes</th><th>Variantes</th><th>Información genotipo-fenotipo</th></tr></thead><tbody id="cmp"></tbody></table></div>
+<p class="note">Las cifras corresponden a estudios independientes y no representan una comparación directa entre poblaciones equivalentes.</p>
+<h3>Interpretación</h3>
+<p>No es posible predecir el cuadro clínico de una persona solo con su genotipo. También influyen otros factores genéticos, bioquímicos y ambientales, y el diagnóstico y tratamiento oportunos [6].</p>
+</section>
+
+<section id="m4" hidden>
+<h2>Módulo 4 · Investigación molecular en Latinoamérica</h2>
+<p>Mapa esquemático (cada casilla es un país, no su forma geográfica). Selecciona un país.</p>
+<div class="map" id="map" role="group" aria-label="Mapa esquemático de Latinoamérica"></div>
+<div class="lg"><span><i style="background:#1d4e89"></i>Estudio molecular identificado</span><span><i style="background:repeating-linear-gradient(45deg,#fff,#fff 3px,#dbe9f7 3px,#dbe9f7 6px);border:1px dashed #1d4e89"></i>Sin cohorte molecular identificada en las fuentes consultadas</span><span><i style="background:#dbe9f7;border:1px solid #c5d6ea"></i>No verificado en este proyecto</span></div>
+<p class="note" style="text-align:center">Ningún color indica ausencia de pacientes o de variantes.</p>
+<div class="card" id="mp" aria-live="polite"></div>
+<div class="card"><h3>Revisión regional [5]</h3>
+<p>Pessoa et al. (2022) identificó 79 estudios observacionales con datos de 4.090 pacientes de países latinoamericanos (estudios transversales, series de casos, reportes de casos y cohortes). Ofrece un panorama de la <b>carga clínica</b>; no es una base de datos de variantes moleculares de PAH.</p></div>
+<div class="card"><h3>Vacío de información en Bolivia</h3>
+<p>La búsqueda documental del proyecto no identificó una cohorte boliviana que caracterice las variantes del gen PAH. Es una limitación de la literatura identificada, no evidencia de ausencia de la enfermedad en el país. Sin datos nacionales no se puede comparar la distribución de variantes bolivianas con la de otros países.</p></div>
+</section>
+
+<section id="refs" hidden>
+<h2>Referencias bibliográficas</h2>
+<ol id="rl"></ol>
+</section>
+</main>
+<footer>PAH-BOL · prototipo académico y documental. No usar para decisiones clínicas.</footer>
+
+<script>
+var R=[
+{t:"Enacán, R. E., et al. (2019). Phenylalanine Hydroxylase (PAH) Genotyping in PKU Argentine Patients. Journal of Inborn Errors of Metabolism & Screening, 7.",d:"10.1590/2326-4594-JIEMS-2019-0012"},
+{t:"Tresbach, R. H., et al. (2026). Genetic landscape of phenylketonuria in Brazil. Orphanet Journal of Rare Diseases, 21.",d:"10.1186/s13023-026-04435-x"},
+{t:"Vela-Amieva, M., et al. (2021). An Updated PAH Mutational Spectrum of Phenylketonuria in Mexican Patients Attending a Single Center: Biochemical, Clinical-Genotyping Correlations. Genes, 12(11), 1676.",d:"10.3390/genes12111676"},
+{t:"Aguirre, A. S., et al. (2024). Expanding diversity within phenylketonuria in Ecuadorian patients: genetic analysis and literature review of newborn screenings. BMC Pediatrics, 24, 739.",d:"10.1186/s12887-024-05140-z"},
+{t:"Pessoa, A. L. S., et al. (2022). Burden of phenylketonuria in Latin American patients: a systematic review and meta-analysis of observational studies. Orphanet Journal of Rare Diseases, 17, 302.",d:"10.1186/s13023-022-02450-2"},
+{t:"GeneReviews. Phenylalanine Hydroxylase Deficiency. NCBI Bookshelf.",u:"https://www.ncbi.nlm.nih.gov/books/NBK1504/"},
+{t:"MedlinePlus Genetics. PAH gene. National Library of Medicine.",u:"https://medlineplus.gov/genetics/gene/pah/"}];
+var NA='<span class="na">No disponible en las fuentes consultadas</span>';
+var C={
+AR:{n:"Argentina",y:2019,p:"103",v:"54",r:1,k:"Enacán et al.",st:"Phenylalanine Hydroxylase (PAH) Genotyping in PKU Argentine Patients",j:"Journal of Inborn Errors of Metabolism & Screening",
+ l:["103 pacientes con PKU; 101 caracterizados completamente.","54 variantes patogénicas diferentes; 90,3 % de los pacientes completamente caracterizados con heterocigosis compuesta.","Mayor concentración en los exones 7, 12, 11 y 6.","77 % de las variantes missense; 77 % afectó el dominio catalítico.","Las nueve variantes más frecuentes representaron el 57 % de los 179 alelos estudiados."],
+ g:"Concordancia general del 62,5 % entre fenotipo predicho y observado. En PKU moderada fue particularmente baja: 17 %. Las predicciones basadas solo en el genotipo tienen limitaciones.",c:"Concordancia general del 62,5 %"},
+BR:{n:"Brasil",y:2026,p:"742",v:"84",r:2,k:"Tresbach et al.",st:"Genetic landscape of phenylketonuria in Brazil",j:"Orphanet Journal of Rare Diseases",
+ l:["742 pacientes; datos de publicaciones, bases públicas e información aportada por médicos.","84 variantes diferentes; heterogeneidad genética.","Variantes más frecuentes también aparecen en otros países, con diferencias regionales."],
+ g:"455 de 742 pacientes (61,3 %) clasificados como PKU clásica. Los autores señalan que las correlaciones genotipo-fenotipo son imperfectas.",c:"61,3 % (455/742) clasificado como PKU clásica"},
+MX:{n:"México",y:2021,p:"124",v:"60",r:3,k:"Vela-Amieva et al.",st:"An Updated PAH Mutational Spectrum of Phenylketonuria in Mexican Patients Attending a Single Center",j:"Genes",
+ l:["124 pacientes de un solo centro; 60 variantes patogénicas; 100 genotipos bialélicos diferentes.","77 % con heterocigosis compuesta.","Variante más frecuente: c.60+5G>T, 14,5 % (36 de 248 alelos).","Variantes novedosas: c.23del, c.625_626insC, c.1315+5_1315+6insGTGTAACAG.","58 % de las variantes missense; 56,6 % afectó el dominio catalítico."],
+ g:"Concordancia del 86,9 % entre fenotipo y genotipo en el subconjunto con genotipos coincidentes en BIOPKU. Fenotipos: 50 % PKU clásica, 20,2 % PKU leve, 29,8 % hiperfenilalaninemia leve. Los autores estimaron la posible respuesta al BH4 a partir del genotipo; no equivale a una respuesta clínica confirmada.",c:"Concordancia del 86,9 % en el subconjunto evaluado"},
+EC:{n:"Ecuador",y:2024,p:"20",v:"15",r:4,k:"Aguirre et al.",st:"Expanding diversity within phenylketonuria in Ecuadorian patients",j:"BMC Pediatrics",
+ l:["20 pacientes con PKU; 15 variantes diferentes; datos clínicos y genéticos.","66,6 % de las variantes missense; 53,3 % afectó el dominio catalítico.","Genotipos destacados: ver tabla de genotipos."],
+ g:"Datos fenotípicos de 11 pacientes: 45,45 % PKU clásica, 45,45 % hiperfenilalaninemia leve, 9 % PKU leve. Concordancia con BIOPKU: 63,6 %.",c:"Concordancia del 63,6 %; datos fenotípicos de 11 pacientes"}};
+var VS=[
+["p.Arg261Gln","c.782G>A","AR","Missense","10,6 % de alelos (de 179 alelos)",1],
+["c.1066-11G>A","","AR","Intrónica","9,5 % de alelos (de 179 alelos)",1],
+["p.Arg408Trp","","AR","Missense","8,3 % de alelos (de 179 alelos)",1],
+["p.Tyr414Cys","","AR",0,"5,5 % de alelos (de 179 alelos)",1],
+["p.Ala403Val","","AR",0,"5 % de alelos (de 179 alelos)",1],
+["p.Val388Met","c.1162G>A","AR","Missense","5 % de alelos (de 179 alelos)",1],
+["p.Arg158Gln","","AR",0,"5 % de alelos (de 179 alelos)",1],
+["p.Leu48Ser","","AR",0,"4 % de alelos (de 179 alelos)",1],
+["p.Ile65Thr","","AR","Missense","4 % de alelos (de 179 alelos)",1],
+["c.1162G>A","p.Val388Met","BR","Missense","16,6 % (denominador: no disponible en las fuentes consultadas)",2],
+["c.1066-11G>A","","BR","Intrónica","13,9 % (denominador: no disponible en las fuentes consultadas)",2],
+["c.782G>A","p.Arg261Gln","BR","Missense","11,8 % (denominador: no disponible en las fuentes consultadas)",2],
+["c.60+5G>T","","MX","Intrónica","14,5 % de alelos (36 de 248)",3],
+["c.23del","","MX",0,"Variante novedosa; frecuencia no disponible en las fuentes consultadas",3],
+["c.625_626insC","","MX",0,"Variante novedosa; frecuencia no disponible en las fuentes consultadas",3],
+["c.1315+5_1315+6insGTGTAACAG","","MX",0,"Variante novedosa; frecuencia no disponible en las fuentes consultadas",3],
+["p.Arg252Trp","c.754C>T","EC","Missense","Solo como genotipo (ver tabla de genotipos)",4],
+["p.Ser349Pro","c.1045T>C","EC","Missense","Solo como genotipo (ver tabla de genotipos)",4],
+["c.441+5G>T","","EC","Intrónica","Solo como genotipo (ver tabla de genotipos)",4]];
+var $=function(i){return document.getElementById(i)};
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
+function rf(n){return "["+n+"]"}
+
+/* navegación por hash */
+var TABS=[["m1","1 · Catálogo"],["m2","2 · Efecto enzimático"],["m3","3 · Genotipo-fenotipo"],["m4","4 · Latinoamérica"],["refs","Referencias"]];
+$("nav").innerHTML=TABS.map(function(t){return '<button role="tab" data-t="'+t[0]+'">'+t[1]+'</button>'}).join("");
+function show(id){
+ if(!TABS.some(function(t){return t[0]==id}))id="m1";
+ TABS.forEach(function(t){$(t[0]).hidden=t[0]!=id});
+ document.querySelectorAll("#nav button").forEach(function(b){b.setAttribute("aria-selected",b.dataset.t==id)});
+}
+$("nav").addEventListener("click",function(e){var t=e.target.dataset&&e.target.dataset.t;if(t){location.hash=t;window.scrollTo(0,0)}});
+window.addEventListener("hashchange",function(){show(location.hash.slice(1))});
+
+/* Módulo 1: fichas */
+var cur="AR";
+function tabs1(){
+ $("t1").innerHTML=Object.keys(C).concat(["BO"]).map(function(k){return '<button aria-pressed="'+(k==cur)+'" data-k="'+k+'">'+(k=="BO"?"Bolivia":C[k].n)+'</button>'}).join("");
+ var c=C[cur];
+ if(cur=="BO"){
+  $("fich").innerHTML='<div class="card"><h3>Bolivia</h3><dl><dt>Estado de caracterización molecular</dt><dd>Información no identificada en las fuentes consultadas</dd><dt>Estudios moleculares nacionales</dt><dd>No identificados en la búsqueda realizada</dd><dt>Número de variantes nacionales</dt><dd>No determinado</dd><dt>Frecuencias alélicas nacionales</dt><dd>No disponibles</dd><dt>Necesidad de investigación</dt><dd>Promover estudios de caracterización molecular y recopilación de información científica nacional.</dd></dl><p class="note">Esto no significa que no existan pacientes con PKU ni variantes de PAH en Bolivia: dentro de la búsqueda realizada no hay información molecular suficiente para un catálogo comparable. No se asignan a Bolivia variantes de otros países.</p><div class="msg">«Bolivia representa un área de oportunidad para ampliar la investigación molecular de la fenilcetonuria en Latinoamérica.»</div></div>';
+  return}
+ $("fich").innerHTML='<div class="card"><h3>'+c.n+'</h3><dl><dt>Estudio</dt><dd>'+c.st+'</dd><dt>Autores</dt><dd>'+c.k+'</dd><dt>Año</dt><dd>'+c.y+'</dd><dt>Revista</dt><dd>'+c.j+'</dd><dt>Pacientes</dt><dd>'+c.p+'</dd><dt>Variantes identificadas</dt><dd>'+c.v+'</dd><dt>Referencia</dt><dd>'+rf(c.r)+' DOI '+R[c.r-1].d+'</dd></dl><ul>'+c.l.map(function(x){return "<li>"+esc(x)+"</li>"}).join("")+'</ul></div>';
+}
+$("t1").addEventListener("click",function(e){if(e.target.dataset.k){cur=e.target.dataset.k;tabs1()}});
+
+/* tabla de variantes */
+var fc=$("fc");Object.keys(C).forEach(function(k){fc.insertAdjacentHTML("beforeend",'<option value="'+k+'">'+C[k].n+'</option>')});
+$("ft").innerHTML='<option value="">Todos los tipos</option><option value="Missense">Missense</option><option value="Intrónica">Intrónica</option><option value="nd">Tipo no disponible</option>';
+function vt(){
+ var q=$("q").value.trim().toLowerCase(),c=fc.value,t=$("ft").value;
+ var rows=VS.filter(function(v){
+  var ty=v[3]||"nd";
+  return (!q||(v[0]+" "+v[1]).toLowerCase().indexOf(q)>-1)&&(!c||v[2]==c)&&(!t||ty==t)});
+ $("vb").innerHTML=rows.length?rows.map(function(v){return "<tr><td>"+esc(v[0])+"</td><td>"+(v[1]?esc(v[1]):"—")+"</td><td>"+C[v[2]].n+"</td><td>"+(v[3]||NA)+"</td><td>"+esc(v[4])+"</td><td>"+rf(v[5])+"</td></tr>"}).join(""):'<tr><td colspan="6">Sin resultados. Prueba con otro nombre o quita los filtros.</td></tr>';
+ $("vn").textContent="Se muestran "+rows.length+" de "+VS.length+" registros. «Tipo general» solo se indica cuando el estudio lo documenta. Las equivalencias c./p. se muestran solo cuando las fuentes las señalan.";
+}
+["q","fc","ft"].forEach(function(i){$(i).addEventListener("input",vt)});
+
+/* Módulo 2 */
+var E=[["p.Arg261Gln","AR, BR","Missense"],["c.1066-11G>A","AR, BR","Intrónica"],["p.Arg408Trp","AR","Missense"],["p.Val388Met","AR, BR","Missense"],["p.Ile65Thr","AR","Missense"],["c.60+5G>T","MX","Intrónica"],["p.Arg252Trp","EC","Missense"],["p.Ser349Pro","EC","Missense"],["c.441+5G>T","EC","Intrónica"]];
+$("eb").innerHTML=E.map(function(e){return "<tr><td>"+e[0]+"</td><td>"+e[1]+"</td><td>"+e[2]+"</td><td>"+'<span class="na">Efecto funcional específico: no determinado en las fuentes consultadas</span></td></tr>'}).join("");
+
+/* Módulo 3 */
+$("gp").innerHTML=Object.keys(C).map(function(k){var c=C[k];return '<div class="card"><h3>'+c.n+' <span class="note">'+c.k+' ('+c.y+') '+rf(c.r)+'</span></h3><p>'+esc(c.g)+'</p></div>'}).join("");
+var mx=742;
+$("cmp").innerHTML=Object.keys(C).map(function(k){var c=C[k];return "<tr><td>"+c.n+"</td><td>"+c.p+"</td><td>"+c.v+"</td><td>"+c.c+" "+rf(c.r)+"</td></tr>"}).join("")+'<tr><td>Bolivia</td><td>No determinado</td><td>No determinado</td><td>No identificada en las fuentes consultadas</td></tr>';
+
+/* Módulo 4: mapa esquemático */
+var G=[["MX","México",1,0,0],["CU","Cuba",3,0],["HT","Haití",4,0],["DO","Rep. Dom.",5,0],["GT","Guatemala",1,1],["HN","Honduras",2,1],["SV","El Salvador",1,2],["NI","Nicaragua",2,2],["CR","Costa Rica",2,3],["PA","Panamá",3,3],["CO","Colombia",3,4],["VE","Venezuela",4,4],["EC","Ecuador",2,5],["PE","Perú",2,6],["BO","Bolivia",3,6],["BR","Brasil",4,5,1],["CL","Chile",2,7],["PY","Paraguay",3,7],["UY","Uruguay",4,7],["AR","Argentina",3,8]];
+var sel="BO";
+function drawMap(){
+ $("map").innerHTML=G.map(function(g){
+  var cl=C[g[0]]?"s":g[0]=="BO"?"b":"";
+  var st="grid-column:"+(g[2]+1)+(g[4]||g[0]=="BR"?"/span 2":"")+";grid-row:"+(g[3]+1)+(g[0]=="BR"?"/span 2":"");
+  return '<button class="'+cl+'" style="'+st+'" data-k="'+g[0]+'" aria-pressed="'+(g[0]==sel)+'">'+g[1]+'</button>'}).join("");
+ var g=G.filter(function(x){return x[0]==sel})[0],c=C[sel],h;
+ if(c)h='<h3>'+c.n+'</h3><dl><dt>Año del estudio</dt><dd>'+c.y+'</dd><dt>Pacientes</dt><dd>'+c.p+'</dd><dt>Variantes</dt><dd>'+c.v+'</dd><dt>Referencia</dt><dd>'+rf(c.r)+' '+c.k+' ('+c.y+'). '+c.st+'. '+c.j+'. DOI '+R[c.r-1].d+'</dd></dl><p>'+esc(c.g)+'</p>';
+ else if(sel=="BO")h='<h3>Bolivia</h3><p>No se identificó una cohorte molecular nacional en las fuentes consultadas. Año, pacientes y variantes: <span class="na">No disponible en las fuentes consultadas</span>. Es una oportunidad para ampliar la investigación molecular.</p>';
+ else h='<h3>'+g[1]+'</h3><p>Información no revisada suficientemente en este proyecto. Esto no indica ausencia de estudios, de pacientes ni de variantes.</p>';
+ $("mp").innerHTML=h;
+}
+$("map").addEventListener("click",function(e){if(e.target.dataset.k){sel=e.target.dataset.k;drawMap()}});
+
+/* Referencias */
+$("rl").innerHTML=R.map(function(r){return "<li>"+r.t+" "+(r.d?'DOI: '+r.d:esc(r.u))+"</li>"}).join("");
+
+tabs1();vt();drawMap();show(location.hash.slice(1));
+</script>
+</body>
+</html>
